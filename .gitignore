@@ -1,0 +1,5 @@
+# Backups locais de personagens
+Grimorio-*.json
+.DS_Store
+Thumbs.db
+node_modules/

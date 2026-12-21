@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="noite" cx=".5" cy=".37" r=".73">
+      <stop stop-color="#214961"/><stop offset=".62" stop-color="#0b243b"/><stop offset="1" stop-color="#061425"/>
+    </radialGradient>
+    <linearGradient id="ouro" x2=".18" y2="1">
+      <stop stop-color="#ffefbc"/><stop offset=".6" stop-color="#edd09a"/><stop offset="1" stop-color="#c79657"/>
+    </linearGradient>
+    <path id="luz" d="M0-23Q2-2 18 0Q2 2 0 23Q-2 2-18 0Q-2-2 0-23"/>
+    <g id="folha">
+      <path d="M249 288Q214 245 115 236L115 354Q198 358 249 392Z" fill="#0e263b" stroke="#f8dba2" stroke-linejoin="round" stroke-width="12"/>
+      <path d="M86 261L86 380Q179 378 228 408" fill="none" stroke="url(#ouro)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M144 273Q192 278 225 305Q185 287 144 288ZM144 305Q196 312 225 337Q190 322 144 320Z" fill="#d9b97f"/>
+      <path d="M161 214A103 103 0 0 1 223 106" fill="none" stroke="#d9b97f" stroke-width="6" stroke-linecap="round"/>
+      <use href="#luz" x="134" y="148" fill="#f9daa2"/>
+      <circle cx="184" cy="98" r="5" fill="#fff0bc"/>
+      <path d="M178 199L219 180L201 174Z" fill="#ffe9bb"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" fill="url(#noite)"/>
+  <g id="brasao">
+    <use href="#folha"/>
+    <use href="#folha" transform="translate(512 0) scale(-1 1)"/>
+    <path fill="url(#ouro)" d="M256 61Q267 140 339 153Q267 165 256 256Q245 165 173 153Q245 140 256 61Z"/>
+    <path fill="#153349" d="M256 125L273 153L256 184L239 153Z"/>
+    <path fill="#ffedc2" d="M256 269L269 287L256 314L243 287Z"/>
+    <use href="#luz" x="256" y="424" fill="#ffdf9f"/>
+  </g>
+</svg>

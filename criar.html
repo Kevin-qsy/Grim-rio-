@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08192b">
+<title>Criar ficha · Grimório</title>
+<link rel="icon" href="assets/estrela.svg">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Grimório">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script defer src="./pwa.js"></script>
+<link rel="stylesheet" href="hub.css">
+<link rel="stylesheet" href="criar.css">
+<script defer src="catalogo.js"></script>
+<script defer src="classes.js"></script>
+<script defer src="modelo.js"></script>
+<script defer src="regras.js"></script>
+<script defer src="criar.js"></script>
+</head>
+<body>
+<div class="scenery" aria-hidden="true"><div class="lights"></div></div>
+<div class="wizard">
+<div class="top">
+<button id="leave" title="Voltar ao Hub" aria-label="Voltar ao Hub"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button>
+<div id="who"></div>
+
+</div>
+<div id="progress"></div>
+<button id="guide" class="outline" aria-haspopup="dialog" aria-label="Guia de classes e subclasses" title="Guia de classes e subclasses"><svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4V19Q7 18 12 21Q17 18 22 19V4Q16 3 12 6V21"/></svg><span>Guia de classes e subclasses</span></button>
+<div id="status" role="alert" hidden></div>
+<main id="page" tabindex="-1"></main>
+</div>
+<footer><div class="controls"><button id="prev">Voltar</button><small id="hint" aria-live="polite"></small><button class="primary" id="next">Continuar</button></div></footer>
+<dialog id="pop" aria-labelledby="popname"><div class="pophead"><strong id="popname"></strong><button aria-label="Fechar" id="close"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button></div><div id="info"></div><div id="decision"></div></dialog>
+</body></html>

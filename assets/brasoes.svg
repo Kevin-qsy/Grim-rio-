@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+ <path id="estrela" fill="currentColor" stroke="none" d="M0-8Q1-1 6 0Q1 1 0 8Q-1 1-6 0Q-1-1 0-8"/>
+ <g id="ramo">
+  <path d="M57 105Q14 88 18 44M28 81Q15 74 10 61M21 65Q17 52 28 38"/>
+  <path fill="currentColor" stroke="none" d="M18 56Q7 44 15 29Q15 40 18 43ZM22 53Q21 40 35 31Q33 44 22 53M26 76Q14 74 6 55Q20 63 26 76M38 92Q23 92 16 79Q31 82 38 92M48 100Q34 104 26 96Q39 94 48 100M42 94Q31 87 34 74Q42 83 42 94"/>
+ </g>
+ <g id="asa">
+  <path fill="currentColor" stroke="none" d="M33 42Q17 38 3 21Q6 44 33 51ZM32 55Q16 49 9 41Q14 58 32 63ZM32 67Q22 63 16 57Q20 70 33 75ZM34 79L24 71Q27 81 38 87Z"/>
+ </g>
+ <g id="espada"><path fill="currentColor" stroke="none" d="M60 4L66 21L62 68L60 72L58 68L54 21ZM60 78L63 83L62 99L66 105L60 113L54 105L58 99L57 83Z"/><path d="M39 80L60 73L81 80L76 72L60 68L44 72Z"/></g>
+ <g id="escudo"><path d="M60 28Q48 39 34 39V63Q34 84 60 102Q86 84 86 63V39Q72 39 60 28Z"/><path stroke-width="1" d="M60 35Q49 43 39 44V63Q39 81 60 95Q81 81 81 63V44Q71 43 60 35Z"/></g>
+</defs>
+<symbol id="patrulheiro" viewBox="0 0 120 120">
+ <use href="#ramo"/><use href="#ramo" transform="translate(120 0) scale(-1 1)"/>
+ <path d="M60 19V98M28 28Q43 28 47 40Q50 52 60 55Q70 52 73 40Q77 28 92 28L60 92L28 28"/>
+ <path fill="currentColor" stroke="none" d="M60 4L69 28L60 22L51 28ZM58 88L49 77V88L60 103L71 88V77L62 88ZM26 24Q48 22 51 40Q52 47 60 51Q68 47 69 40Q72 22 94 24Q77 28 74 40Q70 56 60 57Q50 56 46 40Q43 28 26 24"/>
+ <use href="#estrela" x="60" y="110"/><use href="#estrela" x="34" y="16"/><use href="#estrela" x="86" y="16"/>
+</symbol>
+<symbol id="guardiao" viewBox="0 0 120 120">
+ <use href="#asa"/><use href="#asa" transform="translate(120 0) scale(-1 1)"/><use href="#escudo"/>
+ <path fill="currentColor" stroke="none" d="M60 89L55 76L57 60L46 63L44 57L57 55L57 50L55 47L60 41L65 47L63 50L63 55L76 57L74 63L63 60L65 76ZM38 32L30 13L47 24L60 6L73 24L90 13L82 32L78 25L71 30L60 18L49 30L42 25Z"/>
+ <use href="#estrela" x="60" y="111"/>
+</symbol>
+<symbol id="feiticeiro" viewBox="0 0 120 120">
+ <path d="M60 13L96 60L60 107L24 60Z" opacity=".62"/>
+ <circle cx="60" cy="60" r="43" stroke-width=".9" stroke-dasharray="54 13.54" transform="rotate(9 60 60)"/>
+ <path fill="currentColor" stroke="none" d="M27 47C19 110 101 110 93 47C85 95 35 95 27 47M60 20Q63 51 83 54Q63 57 60 78Q57 57 37 54Q57 51 60 20"/>
+ <path stroke-width="1.2" d="M31 29L49 47M89 29L71 47M38 74L50 62M82 74L70 62"/>
+ <use href="#estrela" x="60" y="9"/><use href="#estrela" x="60" y="110"/><use href="#estrela" x="17" y="60"/><use href="#estrela" x="103" y="60"/>
+</symbol>
+<symbol id="bardo" viewBox="0 0 120 120">
+ <use href="#ramo"/><use href="#ramo" transform="translate(120 0) scale(-1 1)"/>
+ <path d="M34 28Q43 30 40 49Q30 80 60 85Q90 80 80 49Q77 30 86 28Q71 24 72 41L48 41Q49 24 34 28ZM50 42V72M60 42V79M70 42V72M44 70Q60 77 76 70"/><use href="#estrela" x="60" y="21"/>
+</symbol>
+<symbol id="druida" viewBox="0 0 120 120">
+ <use href="#ramo"/><use href="#ramo" transform="translate(120 0) scale(-1 1)"/>
+ <path d="M60 97V32M60 67Q20 47 60 10Q100 47 60 67ZM60 85Q32 75 33 52Q59 62 60 85Q88 75 87 52Q61 62 60 85ZM47 91L60 82L73 91"/><use href="#estrela" x="60" y="109"/>
+</symbol>
+<symbol id="guerreiro" viewBox="0 0 120 120">
+ <use href="#espada" transform="rotate(42 60 60)"/><use href="#espada" transform="rotate(-42 60 60)"/><use href="#estrela" x="60" y="22"/><use href="#estrela" x="60" y="100"/>
+</symbol>
+<symbol id="ladino" viewBox="0 0 120 120">
+ <path d="M60 8L106 60L60 112L14 60ZM26 60Q60 26 94 60Q60 94 26 60Z"/><use href="#espada" transform="rotate(180 60 60) translate(12 12) scale(.8)"/>
+</symbol>
+<symbol id="serafim" viewBox="0 0 120 120">
+ <use href="#asa"/><use href="#asa" transform="translate(120 0) scale(-1 1)"/><ellipse cx="60" cy="22" rx="25" ry="9"/><use href="#estrela" transform="translate(60 65) scale(4 5)"/>
+</symbol>
+<symbol id="mago" viewBox="0 0 120 120">
+ <path d="M60 49Q44 34 19 37V86Q44 83 60 98Q76 83 101 86V37Q76 34 60 49V98M26 46V79Q45 77 54 85M94 46V79Q75 77 66 85M60 12L69 25L60 38L51 25Z"/><use href="#estrela" x="60" y="110"/>
+</symbol>
+</svg>

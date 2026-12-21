@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08192b">
+<title>Ficha · Grimório</title>
+<link rel="icon" href="assets/estrela.svg">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Grimório">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script defer src="./pwa.js"></script>
+<link rel="stylesheet" href="hub.css">
+<link rel="stylesheet" href="criar.css">
+<link rel="stylesheet" href="ficha.css">
+<script defer src="catalogo.js"></script>
+<script defer src="classes.js"></script>
+<script defer src="modelo.js?v=6b5d89bf51"></script>
+<script defer src="baralho.js"></script>
+<script defer src="aprimoramentos.js?v=775b7eeb3d"></script>
+<script defer src="evolucao.js?v=9aa781a6c4"></script>
+<script defer src="regras.js"></script>
+<script defer src="exemplos.js?v=1ff8c4f9fc"></script>
+<link rel="stylesheet" href="upar.css?v=37f46f7bcb">
+<script defer src="transferencia.js?v=aaf1f47924"></script>
+<script defer src="upar.js?v=cb1fff271e"></script>
+<script defer src="ficha.js?v=b68845db03"></script>
+</head>
+<body>
+<div class="scenery" aria-hidden="true"><div class="lights"></div></div>
+<main>
+<div class="ribbon"><a href="./" aria-label="Voltar ao Hub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Hub</a><span id="kind">Ficha de personagem</span></div>
+<div id="sheet"></div>
+</main>
+<div role="navigation" aria-label="Seções da ficha" id="shortcuts" hidden>
+<button data-section="perfil"><svg viewBox="0 0 24 24"><path d="M7 3h13a2 2 0 0 1 2 2v2h-4m2-4q-2 0-2 3v12q0 3-3 3H5q-3 0-3-4h10q0 4 3 4M5 17V5q0-2 2-2m2 5h5m-5 4h4"/></svg>Ficha</button>
+<button data-section="equipamentos"><svg viewBox="0 0 24 24"><path d="M8 13 17 4l5-2-2 5-9 9M5 11l8 8M3 21l6-6M2 19l3 3"/></svg>Equipamentos</button>
+<button data-section="habilidades"><svg viewBox="0 0 24 24"><path d="M10 3Q11 12 19 13Q11 14 10 22Q9 14 2 13Q9 12 10 3ZM18 2v6m-3-3h6"/></svg>Habilidades</button>
+<button data-section="cartas"><svg viewBox="0 0 24 24"><path d="M6 6 2 7 5 21 9 20M11 2l12 2-3 18-12-2ZM16 8l2 4-3 4-2-4Z"/></svg>Cartas</button>
+</div>
+<dialog id="pop" aria-labelledby="popname">
+<div class="pophead"><strong id="popname"></strong><button aria-label="Fechar" id="close" autofocus><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button></div>
+<div id="info"></div>
+</dialog>
+<dialog id="levelUp" aria-labelledby="upTitle">
+ <div class="upTop">
+  <div class="upHeading"><svg class="upMark" aria-hidden="true"><use/></svg><div><b id="upWho"></b><small id="upStep"></small></div>
+  <button id="upClose" aria-label="Fechar evolução"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+  <div id="upProgress"></div>
+ </div>
+ <div id="upScroll"><h2 id="upTitle" tabindex="-1"></h2><div id="upBody"></div></div>
+ <div id="upFoot"><p id="upError" role="alert"></p>
+ <div class="upRow"><button id="upBack">Voltar</button><button class="primary" id="upNext">Continuar</button></div></div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "Grimório · Daggerheart",
+  "short_name": "Grimório",
+  "lang": "pt-BR",
+  "description": "Crie e evolua personagens de Daggerheart. Consulte suas fichas, as regras e as cartas de domínio mesmo sem internet.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071a2e",
+  "theme_color": "#08192b",
+  "icons": [
+    { "src": "assets/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "assets/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "assets/maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Criar ficha", "url": "./criar.html" },
+    { "name": "Regras", "url": "./regras.html" },
+    { "name": "Cartas de domínio", "url": "./cartas.html" }
+  ]
+}
